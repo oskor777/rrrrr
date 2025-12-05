@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Store</title>
+  <link rel="stylesheet" href="./stiyle.css">
+</head>
+
+<body>
+
+  <div class="form-box">
+    <input id="name" type="text" placeholder="Product name">
+    <input id="price" type="number" placeholder="Price">
+    <input id="color" type="text" placeholder="Color (e.g. red)">
+    <input id="year" type="number" placeholder="Year">
+    <input id="image" type="text" placeholder="Image URL">
+    <button onclick="addProduct()">Add Product</button>
+  </div>
+
+  <div class="filter-box">
+    <input id="search" type="text" placeholder="Search" onkeyup="renderProducts()">
+
+    <select id="yearFilter" onchange="renderProducts()">
+      <option value="all">All</option>
+      <option value="1980-2000">1980-2000</option>
+      <option value="2000-2010">2000-2010</option>
+      <option value="2010-2020">2010-2020</option>
+      <option value="2020-2030">2020-2030</option>
+    </select>
+  </div>
+
+  <div id="productList" class="products"></div>
+
+  <script src="./scipt.js"></script>
+</body>
+
+</html>
